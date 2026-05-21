@@ -37,7 +37,7 @@ from telegram.ext import (
 # CONFIGURACIÓN
 # ---------------------------------------------------------------------------
 
-TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN") or "8658543489:AAGqbpgHqYiLpakrgd8X5XXrlU8ifGAoWF0"
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN") or "8658543489:AAHPcrlyNPyVplf4Nhy03Pi2aHodioMPNss"
 
 FILES = [
     {
